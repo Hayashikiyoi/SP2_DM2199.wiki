@@ -36,4 +36,4 @@
 
 **Step 6 :** In Render use the objects xyz position for translation
 
-**Step 7:(Finally)** In Exit() remember to delete your mesh using the same method as **step 2**.
+**Step 7:(Finally)** In Exit() remember to delete your mesh using the same method as **step 3**.
