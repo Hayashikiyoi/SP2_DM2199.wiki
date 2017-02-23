@@ -1,7 +1,7 @@
 1. After declaring a bullet as Bullet* Name[numOfBullets], initialize it as NULL and delete during exit.
 2. Set collider box for it.
 3. Implement the follow codes under Update.
-4.1    for(int i = 0; i<numOfNullet;++i)
+4.1    `for(int i = 0; i<numOfNullet;++i)`
        {
 4.2        if(bullet[i] && player->trigger(bullet[i])
           {
